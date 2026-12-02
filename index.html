@@ -3,259 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Alfombras de África · Alfombras de piel africana auténtica</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Alfombras de piel auténtica de África: kudu, oryx, ñu, impala, springbok y más. Pieles originales curtidas artesanalmente, con 10 años de garantía y envío gratuito en la UE. Showroom en Madrid.">
-<meta property="og:title" content="Alfombras de África · Pieles auténticas para casa y oficina">
-<meta property="og:description" content="Catálogo de alfombras de piel africana originales. Consulta disponibilidad y precio sin compromiso.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Store","name":"Alfombras de África","legalName":"Femwagen Motor Madrid S.L.","url":"https://alfombrasdeafrica.com/","telephone":"+34 910 607 261","email":"info@alfombrasdeafrica.com","address":{"@type":"PostalAddress","streetAddress":"Plaza Ciudad de Viena, 6","postalCode":"28040","addressLocality":"Madrid","addressCountry":"ES"},"openingHours":["Mo-Fr 09:00-14:00","Mo-Fr 15:00-18:00"]}
-</script>
-<style>
-/* VOICE occasion, sober and warm: a gallery of natural hides
-   IDEA a curtidor's showroom: each hide pinned flat, labelled like a specimen card
-   PICTURE drawn hides (species pattern inside a pelt silhouette), large in the hero, one per card
-   COLOUR deep acacia brown ground in hero/footer, sand-white catalogue, ochre accent, zebra black
-   TYPE Fraunces 800 display + Inter text
-   LAYOUT laptop: title left, hides fanned right; phone: title, hides, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#fbf8f3,#16110d);--ink:light-dark(#21180f,#f1e8dc);--mute:light-dark(#6b5d4d,#b5a593);--card:light-dark(#fff,#211913);--line:light-dark(#e6dccd,#3a2e24);--deep:#2a1d14;--deep2:#3b2a1d;--ochre:#d9952e;--ochre-ink:light-dark(#9a5d0c,#e9a94a);--sold:#8f2f22}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em;line-height:1.08;margin:0}
-a{color:inherit}
-.wrap{max-width:1240px;margin-inline:auto}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#f1e8dc;padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-top:calc(12px + env(safe-area-inset-top,0px))}
-.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.logo{font-family:Fraunces,serif;font-weight:800;font-size:21px;text-decoration:none;margin-right:auto}
-.logo span{color:var(--ochre)}
-.top nav{display:flex;gap:18px;font-size:15px;flex-wrap:wrap}
-.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;text-decoration:underline}
-.hero{background:var(--deep);color:#f1e8dc;overflow:clip}
-.hero .wrap.pk{display:block}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
-.hero h1{font-size:clamp(38px,4.8vw,62px);font-weight:800}
-.hero p.lead{font-size:18px;max-width:34em;color:#d9cbb8;margin:20px 0 28px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer}
-.btn.pri{background:var(--ochre);color:#1d130b}.btn.pri:hover{background:#e8a640}
-.btn.sec{border-color:#8a7660;color:#f1e8dc;background:none}.btn.sec:hover{border-color:#f1e8dc}
-.hides{position:relative;height:clamp(300px,38vw,460px)}
-.hides svg{position:absolute;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
-.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#4a3828;margin-top:48px;border-radius:14px;overflow:hidden}
-.perks div{background:var(--deep2);padding:18px 20px}
-.perks b{display:block;font-size:16px;color:#fff}.perks span{font-size:14px;color:#cdbca6}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
-.head h2{font-size:clamp(32px,4vw,46px)}
-.head p{margin:10px 0 0;color:var(--mute);max-width:40em}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.filters button{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.pic{position:relative;aspect-ratio:1/1;background:light-dark(#efe6d8,#2b2119);display:grid;place-items:center}
-.pic svg{width:78%;height:88%}
-.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;top:12px;left:12px;font:600 12.5px Inter,sans-serif;padding:5px 10px;border-radius:999px;background:#fff;color:#21180f;z-index:2}
-.tag.sold{background:var(--sold);color:#fff}.tag.order{background:var(--deep);color:#f1e8dc}
-.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{font-size:20px}
-.sci{font-size:13.5px;color:var(--mute);font-style:italic}
-.card p{margin:4px 0 8px;font-size:14.5px;color:var(--mute)}
-.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.price{font:700 22px Inter,sans-serif;white-space:nowrap}
-.price small{font-size:13px;font-weight:500;color:var(--mute)}
-.price.ask{font-size:16px;color:var(--ochre-ink)}
-.sold .price{text-decoration:line-through;color:var(--mute);font-size:18px}
-.ask-btn{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
-.ask-btn:hover{background:var(--ink);color:var(--bg)}
-.card.sold .ask-btn{border-color:var(--line);color:var(--mute)}
-.note{font-size:14px;color:var(--mute);margin-top:18px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
-.steps div{border-top:2px solid var(--ochre);padding-top:14px}
-.steps b{font-family:Fraunces,serif;font-size:22px;display:block;margin-bottom:6px}
-.steps p{margin:0;color:var(--mute)}
-.alt{background:light-dark(#f2ebe0,#1d1611)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
-.two h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:16px}
-.two p{margin:0 0 14px}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{font-weight:600;cursor:pointer}
-details p{color:var(--mute);margin:10px 0 0}
-form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--ochre);border-color:var(--ochre)}
-.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.ok{background:light-dark(#eef6e9,#1e2a19);border-radius:10px;padding:12px 14px;font-size:14.5px}
-.contact dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:20px 0}
-.contact dt{color:var(--mute)}.contact dd{margin:0;font-weight:500;overflow-wrap:anywhere}
-footer{background:var(--deep);color:#cdbca6;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
-footer b{color:#fff;display:block;margin-bottom:8px}
-footer a{text-decoration:none;display:block;padding:2px 0}footer a:hover{color:#fff}
-@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.hides{height:300px}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}}
-@media(max-width:600px){.top nav{display:none}.perks,.steps{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr)}.hides{height:250px}}
-</style>
-
+<title>Alfombras de piel africana auténtica | Alfombras de África</title>
+<meta name="description" content="Alfombras de piel africana originales: kudu, oryx, ñu, impala, springbok y más. Curtido artesanal, 10 años de garantía y envío gratuito en la UE. Showroom en Madrid.">
+<link rel="canonical" href="https://alvarodeonis.github.io/alfombrasafrica/">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Alfombras de África">
+<meta property="og:title" content="Alfombras de piel africana auténtica | Alfombras de África"><meta property="og:description" content="Alfombras de piel africana originales: kudu, oryx, ñu, impala, springbok y más. Curtido artesanal, 10 años de garantía y envío gratuito en la UE. Showroom en Madrid."><meta property="og:url" content="https://alvarodeonis.github.io/alfombrasafrica/"><meta property="og:image" content="https://alfombrasdeafrica.com/30-home_default/alfombra-piel-de-kudu-tragelaphus-strepsiceros.jpg">
+<meta name="theme-color" content="#14110e">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "name": "Alfombras de África", "legalName": "Femwagen Motor Madrid S.L.", "url": "https://alvarodeonis.github.io/alfombrasafrica/", "telephone": "+34 910 607 261", "email": "info@alfombrasdeafrica.com", "address": {"@type": "PostalAddress", "streetAddress": "Plaza Ciudad de Viena, 6", "postalCode": "28040", "addressLocality": "Madrid", "addressCountry": "ES"}, "openingHours": ["Mo-Fr 09:00-14:00", "Mo-Fr 15:00-18:00"]}, {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/kudu/", "name": "Alfombra de piel de Kudu"}, {"@type": "ListItem", "position": 2, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/oryx/", "name": "Alfombra de piel de Oryx"}, {"@type": "ListItem", "position": 3, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/eland/", "name": "Alfombra de piel de Eland"}, {"@type": "ListItem", "position": 4, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/red-hartebeest/", "name": "Alfombra de piel de Red Hartebeest"}, {"@type": "ListItem", "position": 5, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/nu-negro/", "name": "Alfombra de piel de Ñu negro"}, {"@type": "ListItem", "position": 6, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/nu-azul/", "name": "Alfombra de piel de Ñu azul"}, {"@type": "ListItem", "position": 7, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/blesbok/", "name": "Alfombra de piel de Blesbok"}, {"@type": "ListItem", "position": 8, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/impala/", "name": "Alfombra de piel de Impala común"}, {"@type": "ListItem", "position": 9, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/springbok/", "name": "Alfombra de piel de Springbok"}, {"@type": "ListItem", "position": 10, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/steenbok/", "name": "Alfombra de piel de Steenbok"}, {"@type": "ListItem", "position": 11, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/duiker/", "name": "Alfombra de piel de Duiker"}, {"@type": "ListItem", "position": 12, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/waterbuck/", "name": "Alfombra de piel de Waterbuck"}, {"@type": "ListItem", "position": 13, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/nyala/", "name": "Alfombra de piel de Nyala"}, {"@type": "ListItem", "position": 14, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/bufalo/", "name": "Alfombra de piel de Búfalo"}, {"@type": "ListItem", "position": 15, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/sable/", "name": "Alfombra de piel de Sable"}, {"@type": "ListItem", "position": 16, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/chacal/", "name": "Alfombra de piel de Chacal"}, {"@type": "ListItem", "position": 17, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/cebra/", "name": "Alfombra de piel de Cebra común"}, {"@type": "ListItem", "position": 18, "url": "https://alvarodeonis.github.io/alfombrasafrica/alfombras/cebra-hartmann/", "name": "Alfombra de piel de Cebra de montaña Hartmann"}]}]}</script>
 </head>
-<body>
-<header class="top"><div class="wrap">
-  <a class="logo" href="#inicio">Alfombras <span>de África</span></a>
-  <nav aria-label="Principal"><a href="#catalogo">Catálogo</a><a href="#como">Cómo comprar</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
-</div></header>
-
-<main>
-<section class="hero band" id="inicio"><div class="wrap">
-  <div>
-    <h1>Pieles africanas auténticas, curtidas para durar toda una vida</h1>
-    <p class="lead">Alfombras de kudu, oryx, ñu, springbok y otras especies, piezas únicas y originales que dan carácter a un salón, un despacho o un dormitorio. Elige la tuya y te asesoramos personalmente.</p>
-    <div class="btns"><a class="btn pri" href="#catalogo">Ver el catálogo</a><a class="btn sec" href="#contacto">Pedir información</a></div>
-  </div>
-  <div class="hides" id="heroHides" aria-hidden="true"></div>
+<body><header class="hd on-dark"><div class="in">
+<a class="brand" href="">Alfombras <em>de África</em></a>
+<nav aria-label="Principal"><a href="#coleccion">Colección</a><a href="#filosofia">Filosofía</a><a href="#comprar">Cómo comprar</a><a class="cta" href="#contacto">Contacto</a></nav>
+</div></header><main>
+<section class="hero"><div class="in hero-g">
+<div class="hero-t">
+<h1>Pieles africanas auténticas, curtidas para toda una vida</h1>
+<p>Cada alfombra es una pieza única, con el dibujo y el tono que la naturaleza le dio. Seleccionamos y curtimos a mano pieles originales de África para salones, dormitorios y despachos con carácter.</p>
+<div class="btns"><a class="btn solid" href="#coleccion">Descubrir la colección</a><a class="btn line" href="#contacto">Hablar con nosotros</a></div>
 </div>
-<div class="wrap pk"><div class="perks">
-  <div><b>Envío gratuito a toda la UE</b><span>Entrega en 24 a 48 horas</span></div>
-  <div><b>10 años de garantía</b><span>Todas nuestras pieles son originales</span></div>
-  <div><b>Cambios sin coste</b><span>Si no encaja en tu espacio, lo cambiamos</span></div>
+<a class="hero-p" href="alfombras/kudu/"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s1g"><stop offset="0" stop-color="#b9ab96"/><stop offset=".3" stop-color="#8a7a66"/><stop offset=".7" stop-color="#8a7a66"/><stop offset="1" stop-color="#b9ab96"/></linearGradient><filter id="s1b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s1c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s1f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s1d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s1g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#6f604f" opacity=".6" filter="url(#s1b)"/><path d="M70 20Q135 -20 200 -20T330 20" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><path d="M70 97Q135 57 200 57T330 97" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><path d="M70 174Q135 134 200 134T330 174" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><path d="M70 251Q135 211 200 211T330 251" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><path d="M70 329Q135 289 200 289T330 329" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><path d="M70 406Q135 366 200 366T330 406" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><path d="M70 483Q135 443 200 443T330 483" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s1c)"/><rect width="400" height="500" filter="url(#s1f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/modules/soyresponsiveslider/images/3e29d1d6851eb69631b15864cab07606190eb76b_kudu.png" alt="Alfombra de piel de kudu" onerror="this.remove()"><span class="hero-tag">Kudu · <b>150 €</b></span></a>
+</div>
+<div class="in perks"><div><b>Envío gratuito</b><span>A toda la UE, en 24 a 48 horas</span></div><div><b>10 años de garantía</b><span>Pieles 100 % originales</span></div><div><b>Cambios sin coste</b><span>Si no encaja, la cambiamos</span></div></div>
+</section>
+
+<section class="sec" id="coleccion"><div class="in">
+<div class="sec-h"><div><h2>La colección</h2><p>18 especies. Cada piel es única: el dibujo, el tono y las medidas cambian de una pieza a otra, así que te enviamos fotos reales de las unidades disponibles antes de que decidas.</p></div>
+<div class="filters" role="group" aria-label="Filtrar colección"><button data-f="all" aria-pressed="true">Todas <span>18</span></button><button data-f="ok" aria-pressed="false">Disponibles <span>11</span></button><button data-f="order" aria-pressed="false">Bajo encargo <span>5</span></button><button data-f="sold" aria-pressed="false">Agotadas <span>2</span></button></div></div>
+<div class="grid"><a class="card" href="alfombras/kudu/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s2g"><stop offset="0" stop-color="#b9ab96"/><stop offset=".3" stop-color="#8a7a66"/><stop offset=".7" stop-color="#8a7a66"/><stop offset="1" stop-color="#b9ab96"/></linearGradient><filter id="s2b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s2c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s2f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s2d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s2g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#6f604f" opacity=".6" filter="url(#s2b)"/><path d="M70 20Q135 -20 200 -20T330 20" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><path d="M70 97Q135 57 200 57T330 97" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><path d="M70 174Q135 134 200 134T330 174" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><path d="M70 251Q135 211 200 211T330 251" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><path d="M70 329Q135 289 200 289T330 329" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><path d="M70 406Q135 366 200 366T330 406" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><path d="M70 483Q135 443 200 443T330 483" stroke="#f3efe6" stroke-width="3.5" fill="none" opacity=".85" filter="url(#s2c)"/><rect width="400" height="500" filter="url(#s2f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/30-home_default/alfombra-piel-de-kudu-tragelaphus-strepsiceros.jpg" alt="Alfombra de piel de Kudu (Tragelaphus strepsiceros)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Kudu</h3><i>Tragelaphus strepsiceros</i></div><span class="price">150 €</span></div>
+<p>Gris pardo con finas rayas blancas. La piel más elegante de la sabana.</p></a><a class="card" href="alfombras/oryx/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s3g"><stop offset="0" stop-color="#ece4d8"/><stop offset=".3" stop-color="#b49a7c"/><stop offset=".7" stop-color="#b49a7c"/><stop offset="1" stop-color="#ece4d8"/></linearGradient><filter id="s3b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s3c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s3f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s3d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s3g)"/><path d="M105 -10C95 160 95 340 105 510" stroke="#262019" stroke-width="18" fill="none" filter="url(#s3c)"/><path d="M295 -10C285 160 285 340 295 510" stroke="#262019" stroke-width="18" fill="none" filter="url(#s3c)"/><rect width="400" height="500" filter="url(#s3f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/33-home_default/alfombra-piel-de-oryx-oryx-gazella.jpg" alt="Alfombra de piel de Oryx (Oryx gazella)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Oryx</h3><i>Oryx gazella</i></div><span class="price">150 €</span></div>
+<p>Tono arena con su característica franja negra lateral. Sobria y versátil.</p></a><a class="card" href="alfombras/eland/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s4g"><stop offset="0" stop-color="#d8bc98"/><stop offset=".3" stop-color="#bf9467"/><stop offset=".7" stop-color="#bf9467"/><stop offset="1" stop-color="#d8bc98"/></linearGradient><filter id="s4b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s4c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s4f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s4d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s4g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#9a7149" opacity=".6" filter="url(#s4b)"/><path d="M70 20Q135 -20 200 -20T330 20" stroke="#e9dcc6" stroke-width="2.6" fill="none" opacity=".85" filter="url(#s4c)"/><path d="M70 110Q135 70 200 70T330 110" stroke="#e9dcc6" stroke-width="2.6" fill="none" opacity=".85" filter="url(#s4c)"/><path d="M70 200Q135 160 200 160T330 200" stroke="#e9dcc6" stroke-width="2.6" fill="none" opacity=".85" filter="url(#s4c)"/><path d="M70 290Q135 250 200 250T330 290" stroke="#e9dcc6" stroke-width="2.6" fill="none" opacity=".85" filter="url(#s4c)"/><path d="M70 380Q135 340 200 340T330 380" stroke="#e9dcc6" stroke-width="2.6" fill="none" opacity=".85" filter="url(#s4c)"/><path d="M70 470Q135 430 200 430T330 470" stroke="#e9dcc6" stroke-width="2.6" fill="none" opacity=".85" filter="url(#s4c)"/><rect width="400" height="500" filter="url(#s4f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/35-home_default/alfombra-piel-de-eland-taurotragus-oryx.jpg" alt="Alfombra de piel de Eland (Taurotragus oryx)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Eland</h3><i>Taurotragus oryx</i></div><span class="price">150 €</span></div>
+<p>El mayor de los antílopes: piel amplia, canela suave y rayas tenues.</p></a><a class="card" href="alfombras/red-hartebeest/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s5g"><stop offset="0" stop-color="#c99a6f"/><stop offset=".3" stop-color="#a8603a"/><stop offset=".7" stop-color="#a8603a"/><stop offset="1" stop-color="#c99a6f"/></linearGradient><filter id="s5b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s5c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s5f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s5d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s5g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#7b3f22" opacity=".6" filter="url(#s5b)"/><rect width="400" height="500" filter="url(#s5f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/29-home_default/alfombra-piel-de-red-hartebeest-alcelaphus-buselaphus.jpg" alt="Alfombra de piel de Red Hartebeest (Alcelaphus buselaphus)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Red Hartebeest</h3><i>Alcelaphus buselaphus</i></div><span class="price">150 €</span></div>
+<p>Rojizo intenso con el lomo más oscuro. Calidez inmediata.</p></a><a class="card" href="alfombras/nu-negro/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s6g"><stop offset="0" stop-color="#56463a"/><stop offset=".3" stop-color="#3d3129"/><stop offset=".7" stop-color="#3d3129"/><stop offset="1" stop-color="#56463a"/></linearGradient><filter id="s6b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s6c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s6f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="6"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s6d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s6g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#2a211b" opacity=".6" filter="url(#s6b)"/><rect width="400" height="500" filter="url(#s6f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/38-home_default/alfombra-piel-de-nu-negro-o-de-cola-blanca-wildebeest-black-connochaetes-gnou.jpg" alt="Alfombra de piel de Ñu negro (Connochaetes gnou)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Ñu negro</h3><i>Connochaetes gnou</i></div><span class="price">149 €</span></div>
+<p>También llamado ñu de cola blanca. Marrón profundo, casi negro.</p></a><a class="card" href="alfombras/nu-azul/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s7g"><stop offset="0" stop-color="#8a8781"/><stop offset=".3" stop-color="#6b6b6a"/><stop offset=".7" stop-color="#6b6b6a"/><stop offset="1" stop-color="#8a8781"/></linearGradient><filter id="s7b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s7c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s7f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s7d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s7g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#4c4a47" opacity=".6" filter="url(#s7b)"/><path d="M70 20Q135 -20 200 -20T330 20" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 80Q135 40 200 40T330 80" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 140Q135 100 200 100T330 140" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 200Q135 160 200 160T330 200" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 260Q135 220 200 220T330 260" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 320Q135 280 200 280T330 320" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 380Q135 340 200 340T330 380" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 440Q135 400 200 400T330 440" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><path d="M70 500Q135 460 200 460T330 500" stroke="#3f3c39" stroke-width="4.8" fill="none" opacity=".85" filter="url(#s7c)"/><rect width="400" height="500" filter="url(#s7f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/34-home_default/alfombra-piel-de-nu-azul-wildebeest-blue-connochaetes-taurinus.jpg" alt="Alfombra de piel de Ñu azul (Connochaetes taurinus)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Ñu azul</h3><i>Connochaetes taurinus</i></div><span class="price">149 €</span></div>
+<p>Gris azulado con bandas oscuras en los flancos. Muy actual.</p></a><a class="card" href="alfombras/blesbok/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s8g"><stop offset="0" stop-color="#efe7dc"/><stop offset=".3" stop-color="#7a4c38"/><stop offset=".7" stop-color="#7a4c38"/><stop offset="1" stop-color="#efe7dc"/></linearGradient><filter id="s8b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s8c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s8f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="8"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s8d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s8g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#5a3428" opacity=".6" filter="url(#s8b)"/><rect width="400" height="500" filter="url(#s8f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/32-home_default/alfombra-piel-de-blesbok-damaliscus-pygargus-phillipsi.jpg" alt="Alfombra de piel de Blesbok (Damaliscus pygargus phillipsi)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Blesbok</h3><i>Damaliscus pygargus phillipsi</i></div><span class="price">149 €</span></div>
+<p>Marrón con reflejos violáceos y contraste blanco. Mucho carácter.</p></a><a class="card" href="alfombras/impala/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s9g"><stop offset="0" stop-color="#f2ebe2"/><stop offset=".3" stop-color="#c48f5c"/><stop offset=".7" stop-color="#c48f5c"/><stop offset="1" stop-color="#f2ebe2"/></linearGradient><filter id="s9b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s9c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s9f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s9d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s9g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#9b6037" opacity=".6" filter="url(#s9b)"/><rect width="400" height="500" filter="url(#s9f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/36-home_default/alfombra-piel-de-impala-comun-aepyceros-melampus.jpg" alt="Alfombra de piel de Impala común (Aepyceros melampus)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Impala común</h3><i>Aepyceros melampus</i></div><span class="price">120 €</span></div>
+<p>Dos tonos, castaño en el lomo y beige en los flancos, rematados en blanco.</p></a><a class="card" href="alfombras/springbok/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s10g"><stop offset="0" stop-color="#f4eee6"/><stop offset=".3" stop-color="#c89463"/><stop offset=".7" stop-color="#c89463"/><stop offset="1" stop-color="#f4eee6"/></linearGradient><filter id="s10b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s10c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s10f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="10"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s10d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s10g)"/><path d="M105 -10C95 160 95 340 105 510" stroke="#5e3a22" stroke-width="18" fill="none" filter="url(#s10c)"/><path d="M295 -10C285 160 285 340 295 510" stroke="#5e3a22" stroke-width="18" fill="none" filter="url(#s10c)"/><rect width="400" height="500" filter="url(#s10f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/28-home_default/alfombra-piel-de-springbok-antidorcas-marsupialis.jpg" alt="Alfombra de piel de Springbok (Antidorcas marsupialis)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Springbok</h3><i>Antidorcas marsupialis</i></div><span class="price">90 €</span></div>
+<p>Canela con su banda oscura lateral y vientre blanco.</p></a><a class="card" href="alfombras/steenbok/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s11g"><stop offset="0" stop-color="#dcae82"/><stop offset=".3" stop-color="#c07a45"/><stop offset=".7" stop-color="#c07a45"/><stop offset="1" stop-color="#dcae82"/></linearGradient><filter id="s11b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s11c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s11f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="11"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s11d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s11g)"/><rect width="400" height="500" filter="url(#s11f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/37-home_default/alfombra-piel-de-steenbok-raphicerus-campestris.jpg" alt="Alfombra de piel de Steenbok (Raphicerus campestris)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Steenbok</h3><i>Raphicerus campestris</i></div><span class="price">90 €</span></div>
+<p>Pequeña, de un rojizo luminoso. Elaborada artesanalmente.</p></a><a class="card" href="alfombras/duiker/" data-st="ok">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s12g"><stop offset="0" stop-color="#ab9a84"/><stop offset=".3" stop-color="#8e7a62"/><stop offset=".7" stop-color="#8e7a62"/><stop offset="1" stop-color="#ab9a84"/></linearGradient><filter id="s12b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s12c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s12f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="12"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s12d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s12g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#6e5c47" opacity=".6" filter="url(#s12b)"/><rect width="400" height="500" filter="url(#s12f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/31-home_default/alfombra-piel-de-duiker-sylvicapra-grimmia.jpg" alt="Alfombra de piel de Duiker (Sylvicapra grimmia)" loading="lazy" onerror="this.remove()"></div>
+<div class="cap"><div><h3>Duiker</h3><i>Sylvicapra grimmia</i></div><span class="price">75 €</span></div>
+<p>Formato pequeño en gris pardo. El primer paso perfecto.</p></a><a class="card" href="alfombras/waterbuck/" data-st="order">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s13g"><stop offset="0" stop-color="#948573"/><stop offset=".3" stop-color="#77695a"/><stop offset=".7" stop-color="#77695a"/><stop offset="1" stop-color="#948573"/></linearGradient><filter id="s13b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s13c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s13f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="13"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s13d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s13g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#5d5145" opacity=".6" filter="url(#s13b)"/><rect width="400" height="500" filter="url(#s13f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/44-home_default/alfombra-piel-de-waterbuck.jpg" alt="Alfombra de piel de Waterbuck (Kobus ellipsiprymnus)" loading="lazy" onerror="this.remove()"><span class="chip">Bajo encargo</span></div>
+<div class="cap"><div><h3>Waterbuck</h3><i>Kobus ellipsiprymnus</i></div><span class="price ask">Precio a consultar</span></div>
+<p>Pelo denso y largo en gris pardo. Elaborada artesanalmente.</p></a><a class="card" href="alfombras/nyala/" data-st="order">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s14g"><stop offset="0" stop-color="#6d5442"/><stop offset=".3" stop-color="#4f3a2c"/><stop offset=".7" stop-color="#4f3a2c"/><stop offset="1" stop-color="#6d5442"/></linearGradient><filter id="s14b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s14c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s14f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="14"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s14d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s14g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#3a2a1f" opacity=".6" filter="url(#s14b)"/><path d="M70 20Q135 -20 200 -20T330 20" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 80Q135 40 200 40T330 80" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 140Q135 100 200 100T330 140" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 200Q135 160 200 160T330 200" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 260Q135 220 200 220T330 260" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 320Q135 280 200 280T330 320" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 380Q135 340 200 340T330 380" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 440Q135 400 200 400T330 440" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><path d="M70 500Q135 460 200 460T330 500" stroke="#efe8dc" stroke-width="3.8" fill="none" opacity=".85" filter="url(#s14c)"/><rect width="400" height="500" filter="url(#s14f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/42-home_default/alfombra-piel-de-nyala.jpg" alt="Alfombra de piel de Nyala (Tragelaphus angasii)" loading="lazy" onerror="this.remove()"><span class="chip">Bajo encargo</span></div>
+<div class="cap"><div><h3>Nyala</h3><i>Tragelaphus angasii</i></div><span class="price ask">Precio a consultar</span></div>
+<p>Marrón oscuro con rayas blancas muy marcadas. Muy vistosa.</p></a><a class="card" href="alfombras/bufalo/" data-st="order">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s15g"><stop offset="0" stop-color="#3c342e"/><stop offset=".3" stop-color="#2c2622"/><stop offset=".7" stop-color="#2c2622"/><stop offset="1" stop-color="#3c342e"/></linearGradient><filter id="s15b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s15c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s15f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="15"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s15d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s15g)"/><rect width="400" height="500" filter="url(#s15f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/39-home_default/alfombra-piel-de-bufalo.jpg" alt="Alfombra de piel de Búfalo (Syncerus caffer)" loading="lazy" onerror="this.remove()"><span class="chip">Bajo encargo</span></div>
+<div class="cap"><div><h3>Búfalo</h3><i>Syncerus caffer</i></div><span class="price ask">Precio a consultar</span></div>
+<p>Gran formato y pelo corto y oscuro. Contundente.</p></a><a class="card" href="alfombras/sable/" data-st="order">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s16g"><stop offset="0" stop-color="#f0ebe4"/><stop offset=".3" stop-color="#211b18"/><stop offset=".7" stop-color="#211b18"/><stop offset="1" stop-color="#f0ebe4"/></linearGradient><filter id="s16b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s16c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s16f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="16"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s16d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s16g)"/><rect width="400" height="500" filter="url(#s16f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/43-home_default/alfombra-piel-de-sable.jpg" alt="Alfombra de piel de Sable (Hippotragus niger)" loading="lazy" onerror="this.remove()"><span class="chip">Bajo encargo</span></div>
+<div class="cap"><div><h3>Sable</h3><i>Hippotragus niger</i></div><span class="price ask">Precio a consultar</span></div>
+<p>Negro brillante con contraste blanco. Exclusiva.</p></a><a class="card" href="alfombras/chacal/" data-st="order">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s17g"><stop offset="0" stop-color="#d9a46e"/><stop offset=".3" stop-color="#b8783f"/><stop offset=".7" stop-color="#b8783f"/><stop offset="1" stop-color="#d9a46e"/></linearGradient><filter id="s17b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s17c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s17f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="17"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s17d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s17g)"/><ellipse cx="200" cy="250" rx="62" ry="330" fill="#3b3530" opacity=".6" filter="url(#s17b)"/><ellipse cx="200" cy="250" rx="95" ry="330" fill="#3b3530" filter="url(#s17b)"/><ellipse cx="200" cy="250" rx="90" ry="330" fill="url(#s17d)" opacity=".7"/><rect width="400" height="500" filter="url(#s17f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/41-home_default/alfombra-piel-de-chacal.jpg" alt="Alfombra de piel de Chacal (Canis mesomelas)" loading="lazy" onerror="this.remove()"><span class="chip">Bajo encargo</span></div>
+<div class="cap"><div><h3>Chacal</h3><i>Canis mesomelas</i></div><span class="price ask">Precio a consultar</span></div>
+<p>Manto plateado sobre el lomo y flancos rojizos.</p></a><a class="card" href="alfombras/cebra/" data-st="sold">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s18g"><stop offset="0" stop-color="#f2eee6"/><stop offset=".3" stop-color="#f2eee6"/><stop offset=".7" stop-color="#f2eee6"/><stop offset="1" stop-color="#f2eee6"/></linearGradient><filter id="s18b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s18c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s18f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="18"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s18d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s18g)"/><path d="M-20 -20C80 6 140 -38 200 -14S330 10 420 -24" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 29C80 55 140 11 200 35S330 59 420 25" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 78C80 104 140 60 200 84S330 108 420 74" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 127C80 153 140 109 200 133S330 157 420 123" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 176C80 202 140 158 200 182S330 206 420 172" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 225C80 251 140 207 200 231S330 255 420 221" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 275C80 301 140 257 200 281S330 305 420 271" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 324C80 350 140 306 200 330S330 354 420 320" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 373C80 399 140 355 200 379S330 403 420 369" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 422C80 448 140 404 200 428S330 452 420 418" stroke="#1b1714" stroke-width="22.4" fill="none"/><path d="M-20 471C80 497 140 453 200 477S330 501 420 467" stroke="#1b1714" stroke-width="22.4" fill="none"/><rect width="400" height="500" filter="url(#s18f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/26-home_default/alfombra-piel-de-cebra-comun-equus-quagga.jpg" alt="Alfombra de piel de Cebra común (Equus quagga)" loading="lazy" onerror="this.remove()"><span class="chip sold">Agotado</span></div>
+<div class="cap"><div><h3>Cebra común</h3><i>Equus quagga</i></div><span class="price gone"><s>895 €</s> Agotado</span></div>
+<p>La pieza más icónica: rayas anchas en blanco y negro.</p></a><a class="card" href="alfombras/cebra-hartmann/" data-st="sold">
+<div class="ph"><svg class="sw" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s19g"><stop offset="0" stop-color="#f7f2ea"/><stop offset=".3" stop-color="#efe6d6"/><stop offset=".7" stop-color="#efe6d6"/><stop offset="1" stop-color="#f7f2ea"/></linearGradient><filter id="s19b"><feGaussianBlur stdDeviation="22"/></filter><filter id="s19c"><feGaussianBlur stdDeviation="1.6"/></filter><filter id="s19f"><feTurbulence type="fractalNoise" baseFrequency=".9 .045" numOctaves="2" seed="19"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.35"/></filter><pattern id="s19d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs><rect width="400" height="500" fill="url(#s19g)"/><path d="M-20 -20C80 6 140 -38 200 -14S330 10 420 -24" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 14C80 40 140 -4 200 20S330 44 420 10" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 48C80 74 140 30 200 54S330 78 420 44" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 81C80 107 140 63 200 87S330 111 420 77" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 115C80 141 140 97 200 121S330 145 420 111" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 149C80 175 140 131 200 155S330 179 420 145" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 182C80 208 140 164 200 188S330 212 420 178" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 216C80 242 140 198 200 222S330 246 420 212" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 250C80 276 140 232 200 256S330 280 420 246" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 284C80 310 140 266 200 290S330 314 420 280" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 318C80 344 140 300 200 324S330 348 420 314" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 351C80 377 140 333 200 357S330 381 420 347" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 385C80 411 140 367 200 391S330 415 420 381" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 419C80 445 140 401 200 425S330 449 420 415" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 452C80 478 140 434 200 458S330 482 420 448" stroke="#1b1714" stroke-width="14.4" fill="none"/><path d="M-20 486C80 512 140 468 200 492S330 516 420 482" stroke="#1b1714" stroke-width="14.4" fill="none"/><rect width="400" height="500" filter="url(#s19f)" opacity=".22"/></svg><img src="https://alfombrasdeafrica.com/25-home_default/alfombra-de-cebra-de-montana-hartmann-equus-zebra-hartmannae.jpg" alt="Alfombra de piel de Cebra de montaña Hartmann (Equus zebra hartmannae)" loading="lazy" onerror="this.remove()"><span class="chip sold">Agotado</span></div>
+<div class="cap"><div><h3>Cebra de montaña Hartmann</h3><i>Equus zebra hartmannae</i></div><span class="price gone"><s>895 €</s> Agotado</span></div>
+<p>Rayas finas y muy juntas, vientre claro. Alta calidad y acabado.</p></a></div>
+<p class="fine">Precios con IVA incluido. Todas las pieles se sirven sin forro o con forro de fieltro en el reverso.</p>
+</div></section>
+
+<section class="sec dark" id="filosofia"><div class="in split">
+<h2>Una segunda vida para cada piel</h2>
+<div><p class="big">Alfombras de África nace con una idea sencilla: aprovechar pieles que en muchas comunidades africanas se desechan a diario.</p>
+<p>Proceden de animales cuya carne alimenta a la población local. Gracias a un curtido artesanal de alta calidad, se transforman en piezas duraderas y llenas de personalidad, y parte de cada venta vuelve a los poblados con los que trabajamos.</p>
+<p>Detrás está Femwagen Motor Madrid S.L., pionera en la importación de pieles y accesorios traídos de África.</p></div>
+</div></section>
+
+<section class="sec" id="comprar"><div class="in">
+<h2>Cómo comprar tu alfombra</h2>
+<ol class="steps"><li><b>Elige tu piel</b><p>Explora la colección y abre la ficha de la especie que te guste.</p></li><li><b>Te asesoramos</b><p>Te enviamos fotos reales de las piezas disponibles, sus medidas y las opciones de acabado.</p></li><li><b>La recibes en casa</b><p>Confirmamos el pedido contigo y la recibes en 24 a 48 horas, con envío gratuito en la UE.</p></li></ol>
+</div></section>
+
+<section class="sec soft" id="preguntas"><div class="in split">
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details open><summary>¿Las pieles son originales?</summary><p>Sí. Todas son pieles naturales y originales, curtidas artesanalmente, con 10 años de garantía.</p></details>
+<details><summary>¿Qué medidas tienen?</summary><p>Cada piel tiene su propio tamaño según el animal. Al consultarnos te indicamos las medidas exactas de cada pieza disponible.</p></details>
+<details><summary>¿Qué es el forro de fieltro?</summary><p>Un forro cosido en el reverso que protege el suelo, evita que la alfombra se deslice y le da más cuerpo. También puedes pedirla sin forro.</p></details>
+<details><summary>¿Qué significa «bajo encargo»?</summary><p>Son especies que traemos por pedido. Te indicamos precio, medidas y plazo sin compromiso.</p></details>
+<details><summary>¿Cómo se cuida?</summary><p>Basta con sacudirla de vez en cuando y cepillar el pelo en su dirección natural. Evita mojarla y el sol directo prolongado.</p></details>
 </div></div></section>
 
-<section class="band" id="catalogo"><div class="wrap">
-  <div class="head">
-    <div><h2>Catálogo de alfombras de piel</h2><p>Cada piel es única: el dibujo, el tono y el tamaño varían de una pieza a otra. Pregúntanos por la que más te guste y te enviamos fotos reales de las unidades disponibles.</p></div>
-    <div class="filters" role="group" aria-label="Filtrar">
-      <button data-f="all" aria-pressed="true">Todas</button>
-      <button data-f="ok" aria-pressed="false">Disponibles</button>
-      <button data-f="order" aria-pressed="false">Bajo encargo</button>
-      <button data-f="sold" aria-pressed="false">Agotadas</button>
-    </div>
-  </div>
-  <div class="grid" id="grid"></div>
-  <p class="note">Precios con IVA incluido. Todas las alfombras se sirven sin fieltro o con forro de fieltro en el reverso; consúltanos la opción que prefieras.</p>
+<section class="sec" id="contacto"><div class="in split">
+<div><h2>Hablemos de tu espacio</h2><p class="lead">Cuéntanos qué piel te interesa y dónde la quieres poner. Te respondemos con fotos, medidas y disponibilidad.</p><dl class="cl"><dt>Teléfono</dt><dd><a href="tel:+34910607261">+34 910 607 261</a></dd><dt>Email</dt><dd><a href="mailto:info@alfombrasdeafrica.com">info@alfombrasdeafrica.com</a></dd><dt>Showroom</dt><dd>Plaza Ciudad de Viena, 6 · 28040 Madrid</dd><dt>Horario</dt><dd>Lunes a viernes, 9:00–14:00 y 15:00–18:00</dd></dl></div>
+<form class="enq" data-mail="info@alfombrasdeafrica.com" novalidate>
+<div class="two-f"><label>Nombre<input name="n" required autocomplete="name"></label><label>Email o teléfono<input name="c" required></label></div>
+<label>Alfombra<select name="p"><option value="">Quiero asesoramiento</option><option>Kudu</option><option>Oryx</option><option>Eland</option><option>Red Hartebeest</option><option>Ñu negro</option><option>Ñu azul</option><option>Blesbok</option><option>Impala común</option><option>Springbok</option><option>Steenbok</option><option>Duiker</option><option>Waterbuck</option><option>Nyala</option><option>Búfalo</option><option>Sable</option><option>Chacal</option><option>Cebra común (agotada)</option><option>Cebra de montaña Hartmann (agotada)</option></select></label>
+<label>Mensaje<textarea name="m" rows="4"></textarea></label>
+<button class="btn solid" type="submit">Enviar consulta</button>
+<p class="ok" hidden></p></form>
 </div></section>
-
-<section class="band alt" id="como"><div class="wrap">
-  <h2 style="font-size:clamp(30px,3.6vw,42px)">Cómo comprar tu alfombra</h2>
-  <div class="steps">
-    <div><b>1. Elige</b><p>Explora el catálogo y pulsa «Consultar» en la piel que te interese.</p></div>
-    <div><b>2. Te asesoramos</b><p>Te respondemos con fotos reales de las piezas disponibles, medidas y opciones de acabado.</p></div>
-    <div><b>3. La recibes en casa</b><p>Confirmamos el pedido contigo y la recibes en 24 a 48 horas, con envío gratuito en la UE.</p></div>
-  </div>
-</div></section>
-
-<section class="band" id="nosotros"><div class="wrap two">
-  <div>
-    <h2>Nuestra filosofía</h2>
-    <p>Alfombras de África nace con una idea sencilla: dar una segunda vida a pieles que en muchas comunidades africanas se desechan a diario. Proceden de animales cuya carne sirve de alimento a la población local, y gracias a un curtido de alta calidad se convierten en piezas decorativas duraderas y llenas de personalidad.</p>
-    <p>Parte de cada venta se destina a apoyar a las personas de los poblados con los que trabajamos. Detrás de la empresa está Femwagen Motor Madrid S.L., pionera en la importación de pieles y accesorios traídos de África.</p>
-  </div>
-  <div>
-    <details open><summary>¿Las pieles son originales?</summary><p>Sí. Todas son pieles naturales y originales, curtidas artesanalmente, y cuentan con 10 años de garantía.</p></details>
-    <details><summary>¿Qué es la opción con fieltro?</summary><p>Un forro de fieltro cosido en el reverso que protege el suelo, evita que la alfombra se deslice y le da más cuerpo. También puedes pedirla sin forro.</p></details>
-    <details><summary>¿Qué significa «bajo encargo»?</summary><p>Son especies que traemos por pedido. Escríbenos y te indicamos precio, medidas y plazo de entrega sin compromiso.</p></details>
-    <details><summary>¿Cómo cuido mi alfombra?</summary><p>Basta con sacudirla de vez en cuando y cepillar el pelo en su dirección natural. Evita mojarla y la exposición prolongada al sol directo.</p></details>
-    <details><summary>¿Hacéis envíos fuera de España?</summary><p>Sí, el envío es gratuito a todos los países de la Unión Europea, con entrega en 24 a 48 horas.</p></details>
-  </div>
-</div></section>
-
-<section class="band alt contact" id="contacto"><div class="wrap two">
-  <div>
-    <h2>Pide información sin compromiso</h2>
-    <p>Cuéntanos qué piel te interesa y para qué espacio la quieres. Te respondemos con fotos, medidas y disponibilidad.</p>
-    <dl>
-      <dt>Teléfono</dt><dd><a href="tel:+34910607261">+34 910 607 261</a></dd>
-      <dt>Email</dt><dd><a href="mailto:info@alfombrasdeafrica.com">info@alfombrasdeafrica.com</a></dd>
-      <dt>Dirección</dt><dd>Plaza Ciudad de Viena, 6 · 28040 Madrid</dd>
-      <dt>Horario</dt><dd>Lunes a viernes, de 9:00 a 14:00 y de 15:00 a 18:00</dd>
-    </dl>
-  </div>
-  <form id="f">
-    <div class="pair">
-      <label for="fn">Nombre<input id="fn" required autocomplete="name"></label>
-      <label for="fe">Email o teléfono<input id="fe" required></label>
-    </div>
-    <label for="fp">Alfombra que te interesa<select id="fp"><option value="">Aún no lo sé, quiero asesoramiento</option></select></label>
-    <label for="fm">Mensaje<textarea id="fm" rows="4" placeholder="Por ejemplo: la quiero para un salón de unos 20 m², ¿qué tamaño me recomendáis?"></textarea></label>
-    <button class="btn pri" type="submit">Enviar consulta</button>
-    <div class="ok" id="ok" hidden></div>
-  </form>
-</div></section>
-</main>
-
-<footer class="band"><div class="wrap">
-  <div><b>Alfombras de África</b>Pieles africanas originales para casa y oficina.<br>Femwagen Motor Madrid S.L. · CIF ESB87956645<br>Plaza Ciudad de Viena, 6 · 28040 Madrid<br><br>© 2026 Alfombrasdeafrica.com</div>
-  <div><b>Catálogo</b><a href="#catalogo">Todas las alfombras</a><a href="#catalogo" data-go="ok">Disponibles</a><a href="#catalogo" data-go="order">Bajo encargo</a><a href="#contacto">Contacto</a></div>
-  <div><b>Información</b><a href="#como">Envíos y cambios</a><a href="#nosotros">Sobre nosotros</a><a href="#">Aviso legal</a><a href="#">Política de privacidad</a><a href="#">Política de cookies</a></div>
-</div></footer>
-
-<script>
-{
-const IMG='https://alfombrasdeafrica.com/';
-// p: pattern spec  b=base, e=belly/edge, s=stripes [color,count,width], d=dorsal saddle, fl=flank band, w=wavy
-const P=[
- {n:'Kudu',sci:'Tragelaphus strepsiceros',pr:150,st:'ok',img:'30-home_default/alfombra-piel-de-kudu-tragelaphus-strepsiceros.jpg',t:'Pelaje gris pardo con finas rayas blancas: la piel más elegante de la sabana.',p:{b:'#8a7a66',e:'#b9ab96',s:['#f3efe6',7,2.5],d:'#6f604f'}},
- {n:'Oryx',sci:'Oryx gazella',pr:150,st:'ok',img:'33-home_default/alfombra-piel-de-oryx-oryx-gazella.jpg',t:'Tono arena con la característica franja negra en el costado. Sobria y muy versátil.',p:{b:'#b49a7c',e:'#ece4d8',fl:'#262019'}},
- {n:'Eland',sci:'Taurotragus oryx',pr:150,st:'ok',img:'35-home_default/alfombra-piel-de-eland-taurotragus-oryx.jpg',t:'La mayor de los antílopes: piel amplia, de color canela suave y rayas tenues.',p:{b:'#bf9467',e:'#d8bc98',s:['#e9dcc6',6,1.6],d:'#9a7149'}},
- {n:'Red Hartebeest',sci:'Alcelaphus buselaphus',pr:150,st:'ok',img:'29-home_default/alfombra-piel-de-red-hartebeest-alcelaphus-buselaphus.jpg',t:'Rojizo intenso con lomo más oscuro. Aporta calidez inmediata a cualquier estancia.',p:{b:'#a8603a',e:'#c99a6f',d:'#7b3f22'}},
- {n:'Ñu negro',sci:'Connochaetes gnou',pr:149,st:'ok',img:'38-home_default/alfombra-piel-de-nu-negro-o-de-cola-blanca-wildebeest-black-connochaetes-gnou.jpg',t:'También llamado ñu de cola blanca. Marrón profundo, casi negro, de gran presencia.',p:{b:'#3d3129',e:'#56463a',d:'#2a211b'}},
- {n:'Ñu azul',sci:'Connochaetes taurinus',pr:149,st:'ok',img:'34-home_default/alfombra-piel-de-nu-azul-wildebeest-blue-connochaetes-taurinus.jpg',t:'Gris azulado con bandas oscuras en los flancos. Perfecta para ambientes modernos.',p:{b:'#6b6b6a',e:'#8a8781',s:['#3f3c39',9,3],d:'#4c4a47'}},
- {n:'Blesbok',sci:'Damaliscus pygargus phillipsi',pr:149,st:'ok',img:'32-home_default/alfombra-piel-de-blesbok-damaliscus-pygargus-phillipsi.jpg',t:'Marrón con reflejos violáceos y contraste en blanco. Una piel con mucho carácter.',p:{b:'#7a4c38',e:'#efe7dc',d:'#5a3428'}},
- {n:'Impala común',sci:'Aepyceros melampus',pr:120,st:'ok',img:'36-home_default/alfombra-piel-de-impala-comun-aepyceros-melampus.jpg',t:'Dos tonos, castaño en el lomo y beige en los flancos, rematados en blanco.',p:{b:'#c48f5c',e:'#f2ebe2',d:'#9b6037'}},
- {n:'Springbok',sci:'Antidorcas marsupialis',pr:90,st:'ok',img:'28-home_default/alfombra-piel-de-springbok-antidorcas-marsupialis.jpg',t:'Canela con su banda oscura lateral y vientre blanco. Ideal junto a la cama o el sofá.',p:{b:'#c89463',e:'#f4eee6',fl:'#5e3a22'}},
- {n:'Steenbok',sci:'Raphicerus campestris',pr:90,st:'ok',img:'37-home_default/alfombra-piel-de-steenbok-raphicerus-campestris.jpg',t:'Pequeña y de un rojizo luminoso. Elaborada artesanalmente, perfecta para rincones.',p:{b:'#c07a45',e:'#dcae82'}},
- {n:'Duiker',sci:'Sylvicapra grimmia',pr:75,st:'ok',img:'31-home_default/alfombra-piel-de-duiker-sylvicapra-grimmia.jpg',t:'Pieza de formato pequeño en gris pardo. Un primer paso perfecto en la decoración con pieles.',p:{b:'#8e7a62',e:'#ab9a84',d:'#6e5c47'}},
- {n:'Waterbuck',sci:'Kobus ellipsiprymnus',pr:null,st:'order',img:'44-home_default/alfombra-piel-de-waterbuck.jpg',t:'Pelo denso de tono gris pardo. Elaborada artesanalmente. Disponible bajo encargo.',p:{b:'#77695a',e:'#948573',d:'#5d5145'}},
- {n:'Nyala',sci:'Tragelaphus angasii',pr:null,st:'order',img:'42-home_default/alfombra-piel-de-nyala.jpg',t:'Marrón oscuro con rayas blancas muy marcadas. Una de las pieles más vistosas.',p:{b:'#4f3a2c',e:'#6d5442',s:['#efe8dc',9,2.5],d:'#3a2a1f'}},
- {n:'Búfalo',sci:'Syncerus caffer',pr:null,st:'order',img:'39-home_default/alfombra-piel-de-bufalo.jpg',t:'Gran formato y pelo corto y oscuro. Contundente en salones amplios y despachos.',p:{b:'#2c2622',e:'#3c342e'}},
- {n:'Sable',sci:'Hippotragus niger',pr:null,st:'order',img:'43-home_default/alfombra-piel-de-sable.jpg',t:'Negro brillante con contraste blanco en el vientre. Exclusiva, bajo encargo.',p:{b:'#211b18',e:'#f0ebe4'}},
- {n:'Chacal',sci:'Canis mesomelas',pr:null,st:'order',img:'41-home_default/alfombra-piel-de-chacal.jpg',t:'Manto plateado sobre el lomo y flancos rojizos. Elaborada artesanalmente.',p:{b:'#b8783f',e:'#d9a46e',d:'#3b3530',dots:1}},
- {n:'Cebra común',sci:'Equus quagga',pr:895,st:'sold',img:'26-home_default/alfombra-piel-de-cebra-comun-equus-quagga.jpg',t:'La pieza más icónica: rayas anchas en blanco y negro. Pregunta por la próxima remesa.',p:{b:'#f2eee6',e:'#f2eee6',s:['#1b1714',11,7],w:1}},
- {n:'Cebra de montaña Hartmann',sci:'Equus zebra hartmannae',pr:895,st:'sold',img:'25-home_default/alfombra-de-cebra-de-montana-hartmann-equus-zebra-hartmannae.jpg',t:'Rayas finas y muy juntas, vientre claro. Alta calidad de curtido y acabado.',p:{b:'#efe6d6',e:'#f7f2ea',s:['#1b1714',16,4.5],w:1}}
-];
-const HIDE='M100 18C113 18 119 31 117 46L150 52C162 40 178 30 190 33C184 46 171 62 159 76C165 110 165 142 159 170C173 184 185 200 191 217C177 215 162 205 150 196L117 204C115 217 108 229 100 238C92 229 85 217 83 204L50 196C38 205 23 215 9 217C15 200 27 184 41 170C35 142 35 110 41 76C29 62 16 46 10 33C22 30 38 40 50 52L83 46C81 31 87 18 100 18Z';
-let uid=0;
-function hide(p,label){
- const id='h'+(uid++);let g='';
- g+=`<rect width="200" height="256" fill="url(#${id}g)"/>`;
- if(p.d)g+=`<ellipse cx="100" cy="130" rx="26" ry="110" fill="${p.d}" opacity=".55"/>`;
- if(p.fl)g+=`<path d="M58 70C54 110 54 150 58 190" stroke="${p.fl}" stroke-width="9" fill="none"/><path d="M142 70C146 110 146 150 142 190" stroke="${p.fl}" stroke-width="9" fill="none"/>`;
- if(p.dots)g+=`<ellipse cx="100" cy="125" rx="40" ry="100" fill="${p.d}"/><ellipse cx="100" cy="125" rx="40" ry="100" fill="url(#${id}d)"/>`;
- if(p.s){const[c,n,w]=p.s;for(let i=0;i<n;i++){const y=40+i*(190/n)+(p.w?0:8);
-   if(p.w)g+=`<path d="M0 ${y}Q50 ${y+9} 100 ${y-4}T200 ${y+2}" stroke="${c}" stroke-width="${w}" fill="none"/>`;
-   else g+=`<path d="M60 ${y+14}Q80 ${y} 100 ${y}T140 ${y+14}" stroke="${c}" stroke-width="${w}" fill="none" opacity=".9"/>`;}}
- return `<svg viewBox="0 0 200 256" role="img" aria-label="${label}"><defs><clipPath id="${id}c"><path d="${HIDE}"/></clipPath>
- <linearGradient id="${id}g"><stop offset="0" stop-color="${p.e}"/><stop offset=".26" stop-color="${p.b}"/><stop offset=".74" stop-color="${p.b}"/><stop offset="1" stop-color="${p.e}"/></linearGradient>
- <pattern id="${id}d" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".8" fill="#cfc8bf"/></pattern></defs>
- <g clip-path="url(#${id}c)">${g}</g><path d="${HIDE}" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="1.2"/></svg>`;
-}
-const eur=v=>v.toLocaleString('es-ES',{minimumFractionDigits:0})+' €';
-const TAG={ok:'',order:'<span class="tag order">Bajo encargo</span>',sold:'<span class="tag sold">Agotado</span>'};
-const grid=document.getElementById('grid');
-grid.innerHTML=P.map((x,i)=>`<article class="card ${x.st==='sold'?'sold':''}" data-st="${x.st}">
- <div class="pic">${TAG[x.st]}${hide(x.p,'Alfombra de piel de '+x.n)}<img src="${IMG+x.img}" alt="Alfombra de piel de ${x.n} (${x.sci})" loading="lazy" onerror="this.remove()"></div>
- <div class="body"><h3>${x.n}</h3><div class="sci">${x.sci}</div><p>${x.t}</p>
- <div class="row">${x.pr?`<span class="price">${eur(x.pr)}</span>`:`<span class="price ask">A consultar</span>`}
- <button class="ask-btn" data-i="${i}">${x.st==='sold'?'Avísame':'Consultar'}</button></div></div></article>`).join('');
-const sel=document.getElementById('fp');
-sel.insertAdjacentHTML('beforeend',P.map((x,i)=>`<option value="${i}">${x.n}${x.st==='sold'?' (agotada)':''}</option>`).join(''));
-const btns=[...document.querySelectorAll('.filters button')];
-function filt(f){btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));grid.querySelectorAll('.card').forEach(c=>c.hidden=!(f==='all'||c.dataset.st===f));}
-btns.forEach(b=>b.onclick=()=>filt(b.dataset.f));
-document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>filt(a.dataset.go)));
-grid.addEventListener('click',e=>{const b=e.target.closest('.ask-btn');if(!b)return;const x=P[b.dataset.i];sel.value=b.dataset.i;
- document.getElementById('fm').value=x.st==='sold'?`Me gustaría que me avisarais cuando volváis a tener la alfombra de ${x.n}.`:`Hola, me interesa la alfombra de ${x.n}. ¿Podéis enviarme fotos de las piezas disponibles y medidas?`;
- document.getElementById('contacto').scrollIntoView({behavior:'smooth'});});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value,c=document.getElementById('fe').value,m=document.getElementById('fm').value,pi=sel.value;
- const prod=pi===''?'Asesoramiento':P[pi].n;const body=`Nombre: ${n}\nContacto: ${c}\nAlfombra: ${prod}\n\n${m}`;
- const ok=document.getElementById('ok');ok.hidden=false;ok.textContent='¡Gracias! Abrimos tu programa de correo con la consulta preparada. Si no se abre, escríbenos a info@alfombrasdeafrica.com o llámanos al +34 910 607 261.';
- location.href='mailto:info@alfombrasdeafrica.com?subject='+encodeURIComponent('Consulta web: '+prod)+'&body='+encodeURIComponent(body);});
-// hero: three hides fanned
-const H=[P[12],P[0],P[8]],pos=[['4%','6%','46%',-14],['30%','0%','48%',4],['54%','10%','44%',16]];
-document.getElementById('heroHides').innerHTML=H.map((x,i)=>{const[l,t,w,r]=pos[i];return hide(x.p,'').replace('<svg',`<svg style="left:${l};top:${t};width:${w};height:88%;transform:rotate(${r}deg)"`);}).join('');
-}
-</script>
+</main><footer class="ft"><div class="in">
+<div class="ft-a"><a class="brand" href="">Alfombras <em>de África</em></a><p>Pieles africanas originales, curtidas artesanalmente, para casa y oficina.</p>
+<p>Plaza Ciudad de Viena, 6<br>28040 Madrid<br><a href="tel:+34910607261">+34 910 607 261</a><br><a href="mailto:info@alfombrasdeafrica.com">info@alfombrasdeafrica.com</a></p></div>
+<div class="ft-b"><h4>La colección</h4><div class="ft-links"><a href="alfombras/kudu/">Kudu</a><a href="alfombras/oryx/">Oryx</a><a href="alfombras/eland/">Eland</a><a href="alfombras/red-hartebeest/">Red Hartebeest</a><a href="alfombras/nu-negro/">Ñu negro</a><a href="alfombras/nu-azul/">Ñu azul</a><a href="alfombras/blesbok/">Blesbok</a><a href="alfombras/impala/">Impala común</a><a href="alfombras/springbok/">Springbok</a><a href="alfombras/steenbok/">Steenbok</a><a href="alfombras/duiker/">Duiker</a><a href="alfombras/waterbuck/">Waterbuck</a><a href="alfombras/nyala/">Nyala</a><a href="alfombras/bufalo/">Búfalo</a><a href="alfombras/sable/">Sable</a><a href="alfombras/chacal/">Chacal</a><a href="alfombras/cebra/">Cebra común</a><a href="alfombras/cebra-hartmann/">Cebra de montaña Hartmann</a></div></div>
+<div class="ft-c"><h4>Información</h4><a href="#comprar">Envíos y cambios</a><a href="#filosofia">Sobre nosotros</a><a href="#preguntas">Preguntas frecuentes</a><a href="#contacto">Contacto</a></div>
+</div><div class="in ft-legal"><span>© 2026 Alfombrasdeafrica.com · Femwagen Motor Madrid S.L. · CIF ESB87956645</span><span>Lunes a viernes, 9:00–14:00 y 15:00–18:00</span></div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>
