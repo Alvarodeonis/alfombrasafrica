@@ -10,7 +10,7 @@ BY = {x['slug']: x for x in P}
 
 def eur(v): return f'{v:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.') + ' €'
 def price_html(x, cls='price'):
-    if x['st'] == 'sold': return f'<span class="{cls} gone"><s>{eur(x["pr"])}</s> Agotado</span>'
+    if x['st'] == 'sold': return f'<span class="{cls} gone">{"<s>"+eur(x["pr"])+"</s> " if x["pr"] else ""}Agotado</span>'
     if x['pr'] is None: return f'<span class="{cls} ask">Precio a consultar</span>'
     return f'<span class="{cls}">{eur(x["pr"])}</span>'
 STAT = {'ok': '', 'order': '<span class="chip">Bajo encargo</span>', 'sold': '<span class="chip sold">Agotado</span>'}
@@ -130,7 +130,7 @@ FAQ = """<details open><summary>¿Las pieles son originales?</summary><p>Sí. To
 <details><summary>¿Qué es la opción con fieltro?</summary><p>Puedes pedir la piel sola, curtida, o con fieltro: un protector cosido en el reverso, con flecos negros, que protege el suelo y evita que la alfombra se deslice.</p></details>
 <details><summary>¿Cuánto tarda el envío?</summary><p>El envío es gratuito a todos los países de la Unión Europea, con entrega en 24 a 48 horas.</p></details>
 <details><summary>¿Puedo cambiarla o devolverla?</summary><p>Sí. Si quieres hacer un cambio o una devolución, no tendrá ningún coste para ti.</p></details>
-<details><summary>¿Qué significa «bajo encargo»?</summary><p>Son especies que traemos por pedido. Te indicamos precio, medidas y plazo sin compromiso.</p></details>"""
+<details><summary>¿Qué hago si la piel que quiero está agotada?</summary><p>Pulsa «Avísame» en su ficha y déjanos tus datos. Te escribimos en cuanto llegue la próxima remesa.</p></details>"""
 
 def contact_block(r, sel=None, msg='', title='Contacte con nosotros'):
     return f"""<section class="box contact" id="contacto"><h2 class="tt">{title}</h2><div class="cgrid">
@@ -148,7 +148,7 @@ def home():
     s += f"""<main class="in">
 <div class="slider" aria-label="Destacados"><div class="track">{slides}</div><button class="sp prev" aria-label="Anterior">‹</button><button class="sp next" aria-label="Siguiente">›</button><div class="dots"></div></div>
 <section class="box" id="coleccion"><div class="bar"><div><h1 class="tt">Alfombras de piel africana</h1><p class="intro">Alfombras de piel originales para casa u oficina. Precios con IVA incluido. Para comprar, consúltanos sin compromiso.</p></div>
-<div class="filters" role="group" aria-label="Filtrar"><button data-f="all" aria-pressed="true">Todas ({len(P)})</button><button data-f="ok" aria-pressed="false">Disponibles ({n_ok})</button><button data-f="order" aria-pressed="false">Bajo encargo ({n_or})</button><button data-f="sold" aria-pressed="false">Agotadas ({n_so})</button></div></div>
+<div class="filters" role="group" aria-label="Filtrar"><button data-f="all" aria-pressed="true">Todas ({len(P)})</button><button data-f="ok" aria-pressed="false">Disponibles ({n_ok})</button>{f'<button data-f="order" aria-pressed="false">Bajo encargo ({n_or})</button>' if n_or else ''}<button data-f="sold" aria-pressed="false">Agotadas ({n_so})</button></div></div>
 <p class="noresults" hidden>No encontramos ninguna piel con ese nombre. <a href="#contacto">Pregúntanos</a> y te ayudamos.</p>
 {grid(P, r)}</section>
 <section class="box philo" id="filosofia"><h2 class="tt">Nuestra filosofía</h2><div class="pgrid">
