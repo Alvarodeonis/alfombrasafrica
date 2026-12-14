@@ -1,0 +1,31 @@
+# Copia las fotos de la web antigua (PrestaShop) a assets/img/ para que la web
+# nueva no dependa de ella cuando el dominio apunte a GitHub Pages.
+name: Copiar fotos de la web antigua
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/**']
+permissions:
+  contents: write
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar fotos que falten
+        run: |
+          python3 src/build.py --list-images | while read -r f; do
+            dest="assets/img/$f"
+            [ -s "$dest" ] && continue
+            mkdir -p "$(dirname "$dest")"
+            curl -fsSL -A "Mozilla/5.0" -o "$dest" "https://alfombrasdeafrica.com/$f" || { echo "No se pudo bajar $f"; rm -f "$dest"; }
+          done
+      - name: Regenerar la web con las fotos locales
+        run: python3 src/build.py .
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "Copiar fotos de la web antigua a assets/img"; git push; }

@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from data import P, IMG
 
 OUT = sys.argv[1]
-BASE = 'https://alvarodeonis.github.io/alfombrasafrica/'
+BASE = 'https://alfombrasdeafrica.com/'
 TEL = '+34 910 607 261'; TELH = '+34910607261'; MAIL = 'info@alfombrasdeafrica.com'
 esc = html.escape
 BY = {x['slug']: x for x in P}
@@ -17,8 +17,19 @@ STAT = {'ok': '', 'order': '<span class="chip">Bajo encargo</span>', 'sold': '<s
 CATS = [('hogar', 'Hogar', 'Alfombras de piel para casa', 'Alfombras de piel africana originales para el salón, el dormitorio o la entrada. Piezas únicas que aportan calidez y carácter a cualquier hogar.', lambda x: x['slug'] != 'sable'),
         ('oficina', 'Oficina', 'Alfombras de piel para oficina', 'Pieles africanas auténticas para despachos, recepciones y salas de reuniones. Una forma elegante de dar personalidad a tu espacio de trabajo.', lambda x: x['slug'] not in ('sable', 'cebra')),
         ('decoracion', 'Decoración', 'Pieles para decoración', 'Pieles naturales para vestir sofás, butacas, bancos o paredes, al más puro estilo africano.', lambda x: x['slug'] not in ('sable', 'cebra'))]
-LOGO = IMG + 'img/logo-1640944631.jpg'
+def pic(path):
+    # Usa la copia local en assets/img/ si existe; si no, la foto de la web antigua.
+    if os.path.exists(os.path.join(OUT, 'assets', 'img', path)): return '/assets/img/' + path
+    return IMG + path
+def abs_pic(path):
+    u = pic(path)
+    return BASE.rstrip('/') + u if u.startswith('/') else u
+LOGO = pic('img/logo-1640944631.jpg')
 SLIDES = ['3e29d1d6851eb69631b15864cab07606190eb76b_kudu.png', '48adecb5dd1b4642d14a516bd8f2fc76b5fb5525_oryx_v2.png', 'bee105bef7f01f6f1282f828e8fb420e77875c92_kudu_v2.png', 'f5f923f73b962be88cbcf3787a59b7bfee9be85c_oryx_d.png', '7de07655462b41839f7a83aac5fc523ccdb2d745_cebra_v2.png']
+if OUT == '--list-images':
+    # Fotos (ruta relativa) que el workflow copia de la web antigua a assets/img/
+    print('\n'.join(['img/logo-1640944631.jpg'] + ['modules/soyresponsiveslider/images/' + f for f in SLIDES] + [i for x in P for i in x['img']]))
+    sys.exit()
 
 _u = [0]
 def swatch(p):
@@ -45,7 +56,7 @@ def swatch(p):
             f'<pattern id="{i}d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.1" fill="#d6d0c8"/></pattern></defs>{"".join(g)}</svg>')
 
 def photo(x, k=0, eager=False):
-    src = IMG + x['img'][k]
+    src = pic(x['img'][k])
     lz = '' if eager else ' loading="lazy"'
     return f'<img src="{esc(src)}" alt="Alfombra de piel de {esc(x["n"])} ({esc(x["sci"])})"{lz} onerror="this.remove()">'
 
@@ -141,9 +152,9 @@ def home():
     r = ''
     ld = {"@context": "https://schema.org", "@graph": [ORG, {"@type": "ItemList", "itemListElement": [
         {"@type": "ListItem", "position": k+1, "url": f'{BASE}alfombras/{x["slug"]}/', "name": f'Alfombra de piel de {x["n"]}'} for k, x in enumerate(P)]}]}
-    s = head('Alfombras de piel africana originales | Alfombras de África', 'Alfombras de piel africana originales para casa u oficina: kudu, oryx, ñu, impala, springbok y más. 10 años de garantía y envío gratis en la UE.', '', r, ld, IMG + P[0]['img'][0])
+    s = head('Alfombras de piel africana originales | Alfombras de África', 'Alfombras de piel africana originales para casa u oficina: kudu, oryx, ñu, impala, springbok y más. 10 años de garantía y envío gratis en la UE.', '', r, ld, abs_pic(P[0]['img'][0]))
     s += header(r, 'home')
-    slides = ''.join(f'<div class="slide"><img src="{IMG}modules/soyresponsiveslider/images/{f}" alt="" {"" if k==0 else "loading=lazy"} onerror="this.parentNode.classList.add(\'noimg\');this.remove()">{swatch(BY[["kudu","oryx","kudu","oryx","cebra"][k]]["p"])}<div class="cap-s"><b>{["Kudu","Oryx","Kudu","Oryx","Cebra"][k]}</b><span>{["Desde 150,00 €","150,00 €","La piel más elegante de la sabana","Sobria y versátil","Agotada · consulta la próxima remesa"][k]}</span></div></div>' for k, f in enumerate(SLIDES))
+    slides = ''.join(f'<div class="slide"><img src="{pic("modules/soyresponsiveslider/images/" + f)}" alt="" {"" if k==0 else "loading=lazy"} onerror="this.parentNode.classList.add(\'noimg\');this.remove()">{swatch(BY[["kudu","oryx","kudu","oryx","cebra"][k]]["p"])}<div class="cap-s"><b>{["Kudu","Oryx","Kudu","Oryx","Cebra"][k]}</b><span>{["Desde 150,00 €","150,00 €","La piel más elegante de la sabana","Sobria y versátil","Agotada · consulta la próxima remesa"][k]}</span></div></div>' for k, f in enumerate(SLIDES))
     n_ok = sum(x['st'] == 'ok' for x in P); n_or = sum(x['st'] == 'order' for x in P); n_so = sum(x['st'] == 'sold' for x in P)
     s += f"""<main class="in">
 <div class="slider" aria-label="Destacados"><div class="track">{slides}</div><button class="sp prev" aria-label="Anterior">‹</button><button class="sp next" aria-label="Siguiente">›</button><div class="dots"></div></div>
@@ -178,12 +189,12 @@ def product(x):
     if x['pr']: offer["price"] = x['pr']
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Product", "name": f'Alfombra de piel de {x["n"]} ({x["sci"]})', "description": ' '.join(x['long']),
-         "image": [IMG + i for i in x['img']], "brand": {"@type": "Brand", "name": "Alfombras de África"}, "material": "Piel natural curtida", "offers": offer},
+         "image": [abs_pic(i) for i in x['img']], "brand": {"@type": "Brand", "name": "Alfombras de África"}, "material": "Piel natural curtida", "offers": offer},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE},
             {"@type": "ListItem", "position": 2, "name": x['n'], "item": BASE + path}]}]}
     pr_txt = 'agotada' if x['st'] == 'sold' else ('bajo encargo' if x['pr'] is None else eur(x['pr']))
-    s = head(f'Alfombra de piel de {x["n"]} ({x["sci"]}) | Alfombras de África', f'Alfombra de piel de {x["n"]} original, {pr_txt}. {x["short"]} 10 años de garantía y envío gratis en la UE.', path, r, ld, IMG + x['img'][0])
+    s = head(f'Alfombra de piel de {x["n"]} ({x["sci"]}) | Alfombras de África', f'Alfombra de piel de {x["n"]} original, {pr_txt}. {x["short"]} 10 años de garantía y envío gratis en la UE.', path, r, ld, abs_pic(x['img'][0]))
     s += header(r)
     slides = ''.join(f'<figure class="sl" data-k="{k}">{swatch(x["p"])}{photo(x, k, k==0)}</figure>' for k in range(len(x['img'])))
     thumbs = ''.join(f'<button class="th" data-k="{k}" aria-label="Ver imagen {k+1}">{swatch(x["p"])}{photo(x, k)}</button>' for k in range(len(x['img'])))
@@ -231,7 +242,7 @@ for x in P:
 urls = [BASE] + [f'{BASE}{c[0]}/' for c in CATS] + [f'{BASE}alfombras/{x["slug"]}/' for x in P]
 open(OUT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc><lastmod>2026-12-02</lastmod></url>\n' for u in urls) + '</urlset>\n')
 open(OUT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
-R4 = '/alfombrasafrica/'
+R4 = '/'
 nf = head('Página no encontrada | Alfombras de África', 'La página que buscas no existe.', '404.html', R4, {"@context": "https://schema.org", **ORG})
 nf += header(R4) + f'<main class="in"><section class="box"><h1 class="tt">Esta página no existe</h1><p class="intro">Puede que la piel que buscas haya cambiado de dirección.</p><a class="btn big" href="{R4}#coleccion">Ver todas las alfombras</a></section></main>' + footer(R4)
 open(OUT + '/404.html', 'w').write(nf)
