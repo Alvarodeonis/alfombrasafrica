@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://alvarodeonis.github.io/alfombrasafrica/sitemap.xml
+Sitemap: https://alfombrasdeafrica.com/sitemap.xml
